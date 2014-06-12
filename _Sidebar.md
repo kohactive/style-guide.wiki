@@ -4,4 +4,4 @@
 * [Coffeescript](https://github.com/kohactive/style-guide/wiki/Coffeescript)
 
 ### Back-End
-* [Ruby](#)
+* [Ruby](https://github.com/kohactive/style-guide/wiki/Ruby)
