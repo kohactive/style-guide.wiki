@@ -1,7 +1,7 @@
 ###Front-End
 * [Haml](https://github.com/kohactive/style-guide/wiki/Haml)
 * [Sass](https://github.com/kohactive/style-guide/wiki/Sass)
-* [Coffeescript](#)
+* [Coffeescript](https://github.com/kohactive/style-guide/wiki/Coffeescript)
 
 ### Back-End
 * [Ruby](#)
