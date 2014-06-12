@@ -1,6 +1,6 @@
 ###Front-End
 * [Haml](https://github.com/kohactive/style-guide/wiki/Haml)
-* [Sass](#)
+* [Sass](https://github.com/kohactive/style-guide/wiki/Sass)
 * [Coffeescript](#)
 
 ### Back-End
