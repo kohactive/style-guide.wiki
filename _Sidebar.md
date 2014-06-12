@@ -1,5 +1,5 @@
 ###Front-End
-* [Haml](#)
+* [Haml](https://github.com/kohactive/style-guide/wiki/Haml)
 * [Sass](#)
 * [Coffeescript](#)
 
